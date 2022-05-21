@@ -46,6 +46,11 @@ Support developers for free by checking out from the following stores after havi
 
 * always read [README.md](https://github.com/iNavFlight/inav-configurator/blob/master/README.md)
 
+# Moved functionality
+- 3D motor configuration moved from **Configuration** to **Outputs**
+- Craft name moved from **Configuration** to **OSD**
+- GPS configuration moved from **Configuration** to **GPS**
+
 # What's Changed
 * Added some comparative operations to Programming by @MrD-RC in https://github.com/iNavFlight/inav-configurator/pull/1445
 * Mission control change planer to planner by @breadoven in https://github.com/iNavFlight/inav-configurator/pull/1409
