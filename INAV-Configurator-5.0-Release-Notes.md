@@ -44,7 +44,11 @@ Support developers for free by checking out from the following stores after havi
 
 # Important notes
 
+
 * always read [README.md](https://github.com/iNavFlight/inav-configurator/blob/master/README.md)
+* on Linux you have to make `chrome_crashpad_handler` executable:
+   * `inav-configurator `chmod +x inav-configurator``
+   * `chrome_crashpad_handler `chmod +x chrome_crashpad_handler``
 
 # Moved functionality
 - 3D motor configuration moved from **Configuration** to **Outputs**
