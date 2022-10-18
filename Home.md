@@ -6,4 +6,4 @@ It runs as an app within Google Chrome and allows you to configure the INAV soft
 ## This Wiki
 Currently the INAV Configurator Wiki is pretty small. But work is being done to cover all pages of the configurator, how to used them, and with useful links to Wiki pages and documents on the INAV firmware repository.
 
-If you are new to INAV Configurator, check out the **Welcome** page document. This will introduce you to the interface, and get you started.
+If you are new to INAV Configurator, check out the [**Welcome**](https://github.com/iNavFlight/inav-configurator/wiki/Welcome) page document. This will introduce you to the interface, and get you started.
