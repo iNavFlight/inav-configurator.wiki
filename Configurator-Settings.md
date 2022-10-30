@@ -36,9 +36,9 @@ To use Bing Maps, you will need to get your own API key. To do this, follow thes
 1. In the INAV Configurator options, change the **Map Provider** to Bing Maps.
 1. Put the key that you generated in the Bing Maps Dev Center in the **Map API key** field in the INAV Configurator options.
 
-## Configurator rendering options
+## Changing units
 
-Currently, the only option here is the units used by INAV Configurator. By default, Configurator uses the units used in the firmware. So you will see things in centimetres and centimetres per second. These units typically aren't what we are used to working with. Especially with aircraft, where such small units go by in an instant. These unit settings were added in INAV 4.0 to make Configurator more accessible to all. To change units, just select the ones that you want to use in the drop down list.
+Currently, the only option in **Configurator rendering options** is the units used by INAV Configurator. By default, Configurator uses the units used in the firmware. So you will see things in centimetres and centimetres per second. These units typically aren't what we are used to working with. Especially with aircraft, where such small units go by in an instant. These unit settings were added in INAV 4.0 to make Configurator more accessible to all. To change units, just select the ones that you want to use in the drop down list.
 
 - **None** This is the default option, and uses the firmware units. If you have been using INAV for a long time, you may prefer to keep on using these.
 - **OSD** Uses whatever units you have selected for the OSD of the flight controller plugged in. This is a choice of:
