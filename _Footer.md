@@ -2,4 +2,4 @@
 
 The latest version of INAV Configurator can be found in the [Releases section of this repository](https://github.com/iNavFlight/inav-configurator/releases).
 
-For more information about the features of the INAV firmware. Check out the [firmware Wiki](https://github.com/iNavFlight/inav/wiki) or [technical documents](https://github.com/iNavFlight/inav/tree/master/docs). For supported flight controllers, take a look [here](https://github.com/iNavFlight/inav/tree/master/src/main/target).
+For more information about the features of the INAV firmware. Check out the [firmware Wiki](https://github.com/iNavFlight/inav/wiki) or [technical documents](https://github.com/iNavFlight/inav/tree/master/docs). For supported flight controllers, take a look [here](https://github.com/iNavFlight/inav/tree/master/src/main/target) and [here](https://github.com/iNavFlight/inav/wiki/Boards,-Targets-and-PWM-allocations).
