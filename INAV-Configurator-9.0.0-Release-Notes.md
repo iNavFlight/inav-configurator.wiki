@@ -1,0 +1,106 @@
+# DRAFT !
+
+# INAV Configurator 9.0.0 RC1
+
+![INAV 9.0.0](https://quadmeup.com/assets/inav_7_falcon.png)
+
+This version of the INAV Configurator is _only_ intended to be used with [INAV 9.x firmware](https://github.com/iNavFlight/inav/releases). Do not use with other versions.
+
+Contact other pilots, share experiences, suggestions and ask for help on:
+
+<table>
+  <body>
+<tr>
+<td><img width="48" src="https://discord.com/assets/f9bb9c4af2b9c32a2c5ee0014661546d.png"></td>
+<td><a href="https://discord.gg/peg2hhbYwN" target="_blank">INAV Discord Server</a></td>
+</tr>
+    <tr>
+      <td><img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Facebook_logo_%28square%29.png" width="48"></td>
+      <td><a href="https://www.facebook.com/groups/INAVOfficial">INAV Official on Facebook</a></td>
+    </tr>
+  </tbody>
+</table>
+
+# Important!!
+>We currently don't have access to an Apple Developer Account to sign the Mac binaries, so you will need to run the following command on MacOS
+to unlock the configurator App: <code>xattr -cr "/path/to/your/INAV Configurator.app"</code></p>
+
+Please carefully read all of this document for the best possible experience and safety.
+
+<h2>What version do I need to download?</h2>
+
+| Operating System | Release name |
+|      -----       |     -----    |
+| Windows 32 bit   |      win32   |
+| Windows 64 bit   |      win64   |
+| Mac Intel        |    MacOS_x64 |
+| Mac M series     |  MacOS_arm64 |
+| Linux Intel/AMD  |   linux_x64  |
+| Linux arm (e.g. Raspberry Pi) | linux_arm64 |
+
+
+## INAV 8.x to INAV 9.0 firmware update procedure
+
+1. Use INAV Configurator 8.x CLI to make a `diff all` of your current configuration.
+2. While in the CLI tab press the `Diff all` button and then the `Save to file` button.
+3. Download INAV Configurator 9.0 and flash INAV 9.0 firmware with `FULL CHIP ERASE`.
+4. Connect with INAV Configurator and load the `Diff all` in the CLI tab.
+
+## Known issues
+* Please read INAV Configurator Github [issue](https://github.com/iNavFlight/inav-configurator/issues) reports for outstanding problems that were not resolved in time for the release.
+
+# Important changes
+
+## Esri World Imagery
+* Bing Maps is out of service. _INAV Mission Control_ now uses Esri World Imagery. With the benefit of not requiring an API key.
+
+## OSD changes
+* Rename Vario to Vertical Speed Indicator in the OSD tab.
+* ADSB improved aircraft warning.
+* Extra flexibility surrounding fixedwing minimum ground speed. Wind speed and Direction flight parameters have also been added to the programming Framework. [#2382](https://github.com/iNavFlight/inav-configurator/pull/2382)
+* A vertical throttle indicator can now be selected on the OSD for faster reference than the numerical percentage indicator  [#2354](https://github.com/iNavFlight/inav-configurator/pull/2354)
+
+## SmartPort telemetry options
+This allows pilots to quickly set the telemetry sensors used by both the OpenTX telemetry widget and ETHOS telemetry dashboard. [#2416](https://github.com/iNavFlight/inav-configurator/pull/2416)
+
+
+## Language support
+The INAV Configurator now supports Ukrainian.
+
+## Programming Framework (IPF)
+The `Active` column in the programming framework as been moved in front of the operand conditions. This order is easier to follow, thinking of the `Active` in terms of an IF statement. It might not matter to non-programmers. But is more intuitive for programmers.
+
+## Various bug fixes
+* Mission control WP land fix. [#2371](https://github.com/iNavFlight/inav-configurator/pull/2371)
+* Servo mixer speed value overflow. [#2326](https://github.com/iNavFlight/inav-configurator/pull/2326)
+* Fixedwing Level pitch trim accuracy fix. [#2421](https://github.com/iNavFlight/inav-configurator/pull/2421)
+
+## Important notes
+* Always read [README.md](https://github.com/iNavFlight/inav-configurator/blob/master/README.md)
+* Always read the full [firmware release notes](https://github.com/iNavFlight/inav/wiki/8.0.0-Release-Notes)
+
+# What's Changed
+* Do not run in sandbox to resolve running in linux envs from VSCode by @DzikuVx in [#2133](https://github.com/iNavFlight/inav-configurator/pull/2133)   
+* MSP DisplayPort add DJI native by @mmosca in [#2222](https://github.com/iNavFlight/inav-configurator/pull/2222)   
+* Bump version to 9.0.0 and upgrade packages by @mmosca in [#2257](https://github.com/iNavFlight/inav-configurator/pull/2257) 
+* Removed some unnecessary preset parameters for FW by @b14ckyy in [#2287](https://github.com/iNavFlight/inav-configurator/pull/2287)  
+* Allow options tab to scroll by @sensei-hacker in [#2321](https://github.com/iNavFlight/inav-configurator/pull/2321)  
+* Servo mixer send uint values by @sensei-hacker in [#2326](https://github.com/iNavFlight/inav-configurator/pull/2326) 
+* Group nightly releases and limit to 10 nightlies per major by @mmosca in [#2328](https://github.com/iNavFlight/inav-configurator/pull/2328)  
+* Remove vcp warning from Ports tab by @sensei-hacker in [#2341](https://github.com/iNavFlight/inav-configurator/pull/2341)  
+* Corrected path to app icon in linux zip install instructions by @daijoubu in [#2350](https://github.com/iNavFlight/inav-configurator/pull/2350)  
+* Add vertical throttle gauge by @MrD-RC in [#2354](https://github.com/iNavFlight/inav-configurator/pull/2354)
+* Fix typo in sitl.js by @RobertoD91 in [#2362](https://github.com/iNavFlight/inav-configurator/pull/2362) 
+* Mission control WP options and Geozones fixes by @breadoven in [#2371](https://github.com/iNavFlight/inav-configurator/pull/2371)  
+* Adding Ukrainian translations from crowdin by @smsnvc in [#2381](https://github.com/iNavFlight/inav-configurator/pull/2381)  
+* Add more flexibility for minimum ground speed by @MrD-RC in [#2382](https://github.com/iNavFlight/inav-configurator/pull/2382)
+* Search tab relocate above CLI by @P-I-Engineer in [#2384](https://github.com/iNavFlight/inav-configurator/pull/2384)  
+* Replace Bing Maps with Esri World Imagery by @Scavanger in [#2385](https://github.com/iNavFlight/inav-configurator/pull/2385) 
+* Move Active column in IPF by @MrD-RC in [#2387](https://github.com/iNavFlight/inav-configurator/pull/2387) 
+* Update of Wing 3D Model by @ValkyrieDomi and @b14ckyy in [#2388](https://github.com/iNavFlight/inav-configurator/pull/2388)
+* Leds: don't hide option to control color by RC channel by @sensei-hacker in [#2389](https://github.com/iNavFlight/inav-configurator/pull/2389)
+* Use extended OSD glyphs for dot in numbers and improve aircraft warning by @error414 in [#2391](https://github.com/iNavFlight/inav-configurator/pull/2391)
+* Allow SmartPort telemetry options to be changed on the receiver page by @MrD-RC in [#2416](https://github.com/iNavFlight/inav-configurator/pull/2416)
+* Rename numeric vario to vertical speed indicator by @MrD-RC in [#2418](https://github.com/iNavFlight/inav-configurator/pull/2418)
+* Fix granularity of FW level trim by @MrD-RC in [#2421](https://github.com/iNavFlight/inav-configurator/pull/2421)
+
