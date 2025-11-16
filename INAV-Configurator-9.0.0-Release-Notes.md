@@ -104,6 +104,6 @@ The `Active` column in the programming framework as been moved in front of the o
 * Rename numeric vario to vertical speed indicator by @MrD-RC in [#2418](https://github.com/iNavFlight/inav-configurator/pull/2418)
 * Fix granularity of FW level trim by @MrD-RC in [#2421](https://github.com/iNavFlight/inav-configurator/pull/2421)
 * Fixed OSD page not loading by @MrD-RC in [#2424](https://github.com/iNavFlight/inav-configurator/pull/2424)
-* Add Relative wind offset to IPF by @MrD-RC in https://github.com/iNavFlight/inav-configurator/pull/2426
-* Fix bold text for <strong> (in translations) in non-English languages by @p-fpv in https://github.com/iNavFlight/inav-configurator/pull/2415
+* Add Relative wind offset to IPF by @MrD-RC in [2426](https://github.com/iNavFlight/inav-configurator/pull/2426)
+* Fix bold text for <strong> (in translations) in non-English languages by @p-fpv in [2415](https://github.com/iNavFlight/inav-configurator/pull/2415)
 
