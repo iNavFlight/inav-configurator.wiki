@@ -44,7 +44,7 @@ Please carefully read all of this document for the best possible experience and 
 1. Use INAV Configurator 8.x CLI to make a `diff all` of your current configuration.
 2. While in the CLI tab press the `Diff all` button and then the `Save to file` button.
 3. Download INAV Configurator 9.0 and flash INAV 9.0 firmware with `FULL CHIP ERASE`.
-4. Connect with INAV Configurator and load the `Diff all` in the CLI tab.
+4. Connect with INAV Configurator and load your `Diff all` settings in the CLI tab.
 
 ## Known issues
 * Please read INAV Configurator Github [issue](https://github.com/iNavFlight/inav-configurator/issues) reports for outstanding problems that were not resolved in time for the release.
@@ -103,4 +103,7 @@ The `Active` column in the programming framework as been moved in front of the o
 * Allow SmartPort telemetry options to be changed on the receiver page by @MrD-RC in [#2416](https://github.com/iNavFlight/inav-configurator/pull/2416)
 * Rename numeric vario to vertical speed indicator by @MrD-RC in [#2418](https://github.com/iNavFlight/inav-configurator/pull/2418)
 * Fix granularity of FW level trim by @MrD-RC in [#2421](https://github.com/iNavFlight/inav-configurator/pull/2421)
+* Fixed OSD page not loading by @MrD-RC in [#2424](https://github.com/iNavFlight/inav-configurator/pull/2424)
+* Add Relative wind offset to IPF by @MrD-RC in https://github.com/iNavFlight/inav-configurator/pull/2426
+* Fix bold text for <strong> (in translations) in non-English languages by @p-fpv in https://github.com/iNavFlight/inav-configurator/pull/2415
 
