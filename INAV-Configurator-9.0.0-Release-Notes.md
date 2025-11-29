@@ -74,6 +74,7 @@ The `Active` column in the programming framework as been moved in front of the o
 * Mission control WP land fix. [#2371](https://github.com/iNavFlight/inav-configurator/pull/2371)
 * Servo mixer speed value overflow. [#2326](https://github.com/iNavFlight/inav-configurator/pull/2326)
 * Fixedwing Level pitch trim accuracy fix. [#2421](https://github.com/iNavFlight/inav-configurator/pull/2421)
+* Various configurator ESM updates and fixes.
 
 ## Important notes
 * Always read [README.md](https://github.com/iNavFlight/inav-configurator/blob/master/README.md)
@@ -106,4 +107,12 @@ The `Active` column in the programming framework as been moved in front of the o
 * Fixed OSD page not loading by @MrD-RC in [#2424](https://github.com/iNavFlight/inav-configurator/pull/2424)
 * Add Relative wind offset to IPF by @MrD-RC in [2426](https://github.com/iNavFlight/inav-configurator/pull/2426)
 * Fix bold text for <strong> (in translations) in non-English languages by @p-fpv in [2415](https://github.com/iNavFlight/inav-configurator/pull/2415)
+* Cleanup old references that should have been control_profile by @MrD-RC in [2429](https://github.com/iNavFlight/inav-configurator/pull/2429)
+* Fix 3D model loading in magnetometer tab by @sensei-hacker in [2437](https://github.com/iNavFlight/inav-configurator/pull/2437)
+* Fix ESM conversion in search and logging tabs by @sensei-hacker in [2434](https://github.com/iNavFlight/inav-configurator/pull/2434)
+* Restore checkMSPPortCount and showMSPWarning functions in ports tab by @sensei-hacker in [2436](https://github.com/iNavFlight/inav-configurator/pull/2436)
+* STM32 DFU: Refactor and implement CLI-based reboot protocol by @sensei-hacker in [2433](https://github.com/iNavFlight/inav-configurator/pull/2433)
+* Fix DFU flash: ensure cleanup callback runs on USB error by @sensei-hacker in [2432](https://github.com/iNavFlight/inav-configurator/pull/2432)
+* ESM modules & More by @Scavanger in [2285](https://github.com/iNavFlight/inav-configurator/pull/2285)
+* Warn if too many MSP Ports by @sensei-hacker in [2412](https://github.com/iNavFlight/inav-configurator/pull/2412)
 
