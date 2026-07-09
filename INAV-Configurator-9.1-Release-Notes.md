@@ -1,6 +1,6 @@
 
 
-# INAV Configurator 9.1 RC1
+# INAV Configurator 9.1
 
 ![](https://quadmeup.com/assets/winged-inav.png)
 
@@ -150,4 +150,17 @@ _More details can be found [here](https://github.com/iNavFlight/inav-configurato
 * Easier motor wizard, including variable motor counts by @sensei-hacker in [#2580](https://github.com/iNavFlight/inav-configurator/pull/2580)
 * Add Bulgarian translation by @Pechenikov1 in [#2585](https://github.com/iNavFlight/inav-configurator/pull/2585)
 * OSD elements i18n by @funkill in [#2524](https://github.com/iNavFlight/inav-configurator/pull/2524)
+
+### Since 9.1.0-RC1
+* Fix OSM 403: inject Referer and User-Agent for tile requests by @sensei-hacker in [#2630](https://github.com/iNavFlight/inav-configurator/pull/2630)
+* fix(cli): get mouseover handler via textcomplete Completer, not jQuery internals by @sensei-hacker in [#2652](https://github.com/iNavFlight/inav-configurator/pull/2652)
+* tests/ directory and wire up npm test by @sensei-hacker in [#2653](https://github.com/iNavFlight/inav-configurator/pull/2653)
+* Fix OSD tab and connected-header UI glitches by @b14ckyy in [#2655](https://github.com/iNavFlight/inav-configurator/pull/2655)
+* Fix MSP connection stability: load stalls and connect/reconnect recovery by @b14ckyy in [#2656](https://github.com/iNavFlight/inav-configurator/pull/2656)
+* German (de) translation by @b14ckyy in [#2657](https://github.com/iNavFlight/inav-configurator/pull/2657)
+* Fix servo numbering display in Outputs tab by @sensei-hacker in [#2660](https://github.com/iNavFlight/inav-configurator/pull/2660)
+* Fix typos and grammar in README, MAPPROXY, and 3D model docs by @Archie-Redford in [#2665](https://github.com/iNavFlight/inav-configurator/pull/2665)
+* docs: add detailed MapProxy Docker setup instructions by @JoseSzycho in [#2666](https://github.com/iNavFlight/inav-configurator/pull/2666)
+
+**Full Changelog**: https://github.com/iNavFlight/inav-configurator/compare/9.0.1...9.1.0
 
