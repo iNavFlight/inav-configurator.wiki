@@ -50,6 +50,11 @@ Please carefully read all of this document for the best possible experience and 
 * Please read INAV Configurator Github [issue](https://github.com/iNavFlight/inav-configurator/issues) reports for outstanding problems that were not resolved in time for the release.   
 If you find an issue that has not already been reported. Then open a [new issue](https://github.com/iNavFlight/inav-configurator/issues/new) report.
 
+## Changes in 9.1.1 (Configurator-only patch, no firmware changes)
+
+* Fixed flasher failure message rendering as raw HTML instead of styled red "Failed" text by @daijoubu in [#2678](https://github.com/iNavFlight/inav-configurator/pull/2678)
+* Corrected servo numbering and increased the Outputs tab display to support up to 18 servos on compatible targets by @sensei-hacker in [#2680](https://github.com/iNavFlight/inav-configurator/pull/2680)
+
 # Highlights:
 
 ## GPS Tab UI update 
