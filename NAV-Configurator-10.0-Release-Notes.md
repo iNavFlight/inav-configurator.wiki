@@ -74,8 +74,6 @@ Please read [PR Link](https://github.com/iNavFlight/inav-configurator/pull/2717)
 * **3D mapping terrain view**  
 Allows you to select between 2D and 3D map views when plotting a WP mission in the Mission Control tab. [PR Link](https://github.com/iNavFlight/inav-configurator/pull/2710)
 
-<img width="1139" height="534" alt="3D map view" src="https://github.com/user-attachments/assets/55754cc2-bbf1-4383-a771-c44de0cfceb0" />
-
 
 # ADSB flight area on GPS map
 When an ADSB receiver is present and configured. The configurator GPS tab and OSD can show the danger level of the selected aircraft. Which will be marked in red or orange depend on its IOT warning or alert status. [CPA mode](https://github.com/iNavFlight/inav/blob/maintenance-10.x/docs/ADSB.md#alert-and-warning)
@@ -88,7 +86,6 @@ This tool can also be used to generate map image files for your radio's display,
 
 More information can be found [here](https://inavflight.github.io/docs/next/inav-configurator/map-generator-tab)
 
-<img width="1356" height="543" alt="Map generator tool" src="https://github.com/user-attachments/assets/5f61c415-cc78-4db2-9a02-8741ddee1787" />
 
 
 ## Unified PINIO/PWM output
