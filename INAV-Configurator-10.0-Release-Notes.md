@@ -67,8 +67,10 @@ This also provides initial map centering priority approximation from Google loca
 API key input can be entered in the **Application Options**. Found under the cog icon next to the configurator _Connect_ button.    
 [PR Link](https://github.com/iNavFlight/inav-configurator/pull/2727)
 * **Select waypoints from a list and switch the mission's altitude reference**  
-Adds a "Waypoints" box that allows you to select a waypoint, as well as centers the map and opens the existing editor. Map selection keeps the list in sync.   
+Adds a `Waypoints box` that allows you to select an individual waypoint from those within your mission. It will center that WP on the map and open the editor. Map selection keeps the list in sync.   
 Please read [PR Link](https://github.com/iNavFlight/inav-configurator/pull/2717) for full details.
+
+<img width="269" height="100" alt="Waypoint selector" src="https://github.com/user-attachments/assets/ac508b4f-8942-4a02-b7c6-d97402dc125f" />
 
 
 * **3D mapping terrain view**  
@@ -88,7 +90,9 @@ More information can be found [here](https://inavflight.github.io/docs/next/inav
 
 # Automatic FC board and Magnetometer alignment wizard
 Under the **Alignment tab**. INAV now provides an _auto alignment wizard_ to help reduce setup time and confusion.  
-Alignment figures are obtain in three simple steps.  [PR Link](https://github.com/iNavFlight/inav-configurator/pull/2771)
+Alignment figures are obtained in three simple steps.  [PR Link](https://github.com/iNavFlight/inav-configurator/pull/2771)
+
+<img width="334" height="99" alt="Alignment wizard" src="https://github.com/user-attachments/assets/793d998f-960f-45a2-ac36-0635dfa6e47f" />
 
 ## Unified PINIO/PWM output
 These changes now allows the user to set any timer output to "PINIO / DUTY CYCLE" mode in the mixer tab output map, and Control its duty cycle directly from the _Programming Tab_ using the PINIO PWM condition with a channel index and duty value.   
