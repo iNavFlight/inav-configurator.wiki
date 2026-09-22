@@ -86,7 +86,9 @@ This tool can also be used to generate map image files for your radio's display,
 
 More information can be found [here](https://inavflight.github.io/docs/next/inav-configurator/map-generator-tab)
 
-
+# Automatic FC board and Magnetometer alignment wizard
+Under the **Alignment tab**. INAV now provides an _auto alignment wizard_ to help reduce setup time and confusion.  
+Alignment figures are obtain in three simple steps.  [PR Link](https://github.com/iNavFlight/inav-configurator/pull/2771)
 
 ## Unified PINIO/PWM output
 These changes now allows the user to set any timer output to "PINIO / DUTY CYCLE" mode in the mixer tab output map, and Control its duty cycle directly from the _Programming Tab_ using the PINIO PWM condition with a channel index and duty value.   
@@ -107,7 +109,6 @@ The UI helps provide more intuitive node management.
 * Full parameter enumeration and read
 * ExecuteOpcode (Save to EEPROM)
 * RestartNode
-
 
 ## INAV 10.0 configurator Android app
 This application is still in the **BETA** testing phase of a 3rd party developer. But it has shown itself to work well with only a few issues. Please feel free to use it on your Android device. And provide [feedback](https://github.com/Bingo2023/inav-configurator-android/issues/new) of any issues you may find.
@@ -135,6 +136,7 @@ Once downloaded. Add the `.APK` file to the devices root directory. Then go to *
 ## Important notes
 * Always read [README.md](https://github.com/iNavFlight/inav-configurator/blob/master/README.md) and [INAV notes](https://inavflight.github.io/docs/next/category/inav-configurator)
 * Always read the full [firmware release notes](https://github.com/iNavFlight/inav/wiki/9.1.0-Release-Notes)
+* Wiki [firmware release notes](https://github.com/iNavFlight/inav/wiki/10.0-Release-Notes)
 
 # What's Changed - Pull Requests
 **A big thanks to everyone who has contributed to INAV Configurator 10.0. And a special thanks to our project maintainer, for his tireless cleanups and bug fixes.**
@@ -185,8 +187,12 @@ Once downloaded. Add the `.APK` file to the devices root directory. Then go to *
 * Onboard Logging: expose the secondary-gyro blackbox field and its setting by @MrScothh in [2768](https://github.com/iNavFlight/inav-configurator/pull/2768)
 * Advanced Tuning: FW coordinated WP turn settings by @b14ckyy in [2711](https://github.com/iNavFlight/inav-configurator/pull/2711)
 * LED strip: add rainbow overlay GUI controls by @HereComesWhitey in [2718](https://github.com/iNavFlight/inav-configurator/pull/2718)
-* Onboard Logging: expose the secondary-gyro blackbox field and its setting by @MrScothh in [2768](https://github.com/iNavFlight/inav-configurator/pull/2768)
 * OSD: fix MZTC_STATUS/OSD_TERRAIN_AGL sharing wire id 171 by @sensei-hacker in [2788](https://github.com/iNavFlight/inav-configurator/pull/2788)
+* Settings migration profile for INAV 9.x > 10.0 by @b14ckyy in [2784](https://github.com/iNavFlight/inav-configurator/pull/2784)
+* Advanced Tuning: add nav_cruise_lock_on_level toggle (companion to inav#11804) by @b14ckyy in [2709](https://github.com/iNavFlight/inav-configurator/pull/2709)
+* Forward-merge maintenance-9.x fixes into maintenance-10.x by @sensei-hacker in [2787](https://github.com/iNavFlight/inav-configurator/pull/2787)
+* Remove the dead SOFTSPI ("CPU based SPI") feature and orphaned feature strings by @b14ckyy in [2792](https://github.com/iNavFlight/inav-configurator/pull/2792)
+* Stop swallowing callback exceptions and false-resolved writes in save chains by @sensei-hacker in [2789](https://github.com/iNavFlight/inav-configurator/pull/2789)
 
 
 **Full Changelog**: https://github.com/iNavFlight/inav-configurator/compare/9.1...10.0
