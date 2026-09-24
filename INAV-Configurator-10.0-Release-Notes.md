@@ -23,8 +23,8 @@ Contact other pilots, share experiences, suggestions and ask for help on:
 </table>
 
 >[!Important]
->We currently don't have access to an Apple Developer Account to sign the Mac binaries, so you will need to run the following command on MacOS
-to unlock the configurator App: <code>xattr -cr "/path/to/your/INAV Configurator.app"</code></p>
+>If on Mac you get an error message when trying to run Configurator, it may be necessary to run:
+<code>xattr -cr "/path/to/your/INAV Configurator.app"</code></p>
 
 Please carefully read all of this document for the best possible experience and safety.
 
@@ -43,7 +43,9 @@ Please carefully read all of this document for the best possible experience and 
 ## INAV 9.x to INAV 10.0 firmware update procedure
 
 >[!Tip]
->INAV 10.0 Configurator has a settings update and migration tool in the CLI, for firmware flashing.
+>INAV 10.0 Configurator has a settings update and migration tool on the `Firmware Flasher` page.
+> Take a backup of your old settings, flash the firmware, then use the `Restore Config` button and it will migrate your settings.
+Or you can still upgrade from 9.1 to 10.0 the old way, manually updating the settings.
 
 1. Download [INAV Configurator 10.0](https://github.com/iNavFlight/inav-configurator/releases)
 2. Use INAV Configurator 10.0 CLI to make a `diff all` of your current configuration and press the `Save to file` button. Or press the `Backup Config` button in the `Firmware flasher` tab.
