@@ -119,7 +119,7 @@ The UI helps provide more intuitive node management.
 ## INAV 10.0 configurator Android app
 This application is still in the **BETA** testing phase of a 3rd party developer. But it has shown itself to work well with only a few issues. Please feel free to use it on your Android device. And provide [feedback](https://github.com/Bingo2023/inav-configurator-android/issues/new) of any issues you may find.
 
-The `.APK` file can be found here @ [INAV Configurator 10-beta for Android](https://github.com/Bingo2023/inav-configurator-android/releases/tag/v0.1.0)
+The `.APK` file can be found here @ [INAV Configurator 10.0 RC1 for Android](https://github.com/Bingo2023/inav-configurator-android/releases/tag/v10.0.0-rc1)
 
 Once downloaded. Add the `.APK` file to the devices root directory. Then go to **MyFiles** > **Categories** > **Installation files** and install it.
 
@@ -199,6 +199,11 @@ Once downloaded. Add the `.APK` file to the devices root directory. Then go to *
 * Forward-merge maintenance-9.x fixes into maintenance-10.x by @sensei-hacker in [2787](https://github.com/iNavFlight/inav-configurator/pull/2787)
 * Remove the dead SOFTSPI ("CPU based SPI") feature and orphaned feature strings by @b14ckyy in [2792](https://github.com/iNavFlight/inav-configurator/pull/2792)
 * Stop swallowing callback exceptions and false-resolved writes in save chains by @sensei-hacker in [2789](https://github.com/iNavFlight/inav-configurator/pull/2789)
+* Bump version to 10.0.0 by @sensei-hacker in [2793](https://github.com/iNavFlight/inav-configurator/pull/2793)
+
+After RC 1
+* Treat DSHOT150 as digital, which it has been since 2021 by @MrScothh in [2774](https://github.com/iNavFlight/inav-configurator/pull/2774)
+* Fix empty board list when unstable releases are toggled before the nightly list arrives by @b14ckyy in [2803](https://github.com/iNavFlight/inav-configurator/pull/2803)
 
 
 **Full Changelog**: https://github.com/iNavFlight/inav-configurator/compare/9.1...10.0
